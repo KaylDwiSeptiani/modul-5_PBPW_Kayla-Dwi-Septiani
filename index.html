@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Praktikum PBW - Bootstrap 5</title>
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root { --biru: #0b3d91; --kuning: #f5b700; }
+    body { font-family: 'Segoe UI', system-ui, sans-serif; }
+    .navbar { background: var(--biru); }
+    .hero { background: var(--biru); color: #fff; padding: 5rem 0; }
+    .hero .btn-warning { background: var(--kuning); border-color: var(--kuning); }
+    .judul-bagian { border-left: 6px solid var(--kuning); padding-left: .75rem; }
+    .card-img-top { height: 160px; object-fit: cover; background: #dbe4f5; }
+  </style>
+</head>
+<body>
+
+<!-- 1. NAVBAR (responsif + collapse) -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#beranda">PBW Unsika</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama" aria-controls="menuUtama" aria-expanded="false" aria-label="Buka menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menuUtama">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#beranda">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#materi">Materi</a></li>
+        <li class="nav-item"><a class="nav-link" href="#keahlian">Keahlian</a></li>
+        <li class="nav-item"><a class="nav-link" href="#data">Data</a></li>
+        <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 2. HERO + CONTAINER -->
+<header id="beranda" class="hero">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <span class="badge bg-warning text-dark mb-3">Praktikum Modul 5</span>
+        <h1 class="display-5 fw-bold">Belajar Bootstrap 5 dari Nol</h1>
+        <p class="lead">Halaman ini memakai grid, navbar, card, tabel, form, modal, dan komponen Bootstrap lain yang dipelajari di Modul 5.</p>
+        <a href="#materi" class="btn btn-warning btn-lg me-2">Lihat Materi</a>
+        <a href="#kontak" class="btn btn-outline-light btn-lg">Hubungi Saya</a>
+      </div>
+      <div class="col-lg-5 mt-4 mt-lg-0">
+        <ul class="list-group">
+          <li class="list-group-item active">Nama: Kayla Dwi Septiani</li>
+          <li class="list-group-item">NPM: 2510631170010</li>
+          <li class="list-group-item">Program Studi: Informatika</li>
+          <li class="list-group-item">Mata Kuliah: Pemrograman Berbasis Platform Web</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container my-5">
+
+  <!-- 3. ALERT -->
+  <div class="alert alert-warning alert-dismissible fade show" role="alert">
+    <strong>Info!</strong> Halaman ini dibuat untuk tugas praktikum Modul 5.
+    <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Tutup"></button>
+  </div>
+
+  <!-- 4. GRID + CARD -->
+  <section id="materi" class="my-5">
+    <h2 class="judul-bagian mb-4">Materi Modul 5</h2>
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-img-top"></div>
+          <div class="card-body">
+            <h5 class="card-title">Container &amp; Grid</h5>
+            <p class="card-text">Sistem 12 kolom berbasis Flexbox dengan breakpoint sm, md, lg, xl, dan xxl.</p>
+            <span class="badge bg-primary">Layout</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-img-top"></div>
+          <div class="card-body">
+            <h5 class="card-title">Komponen UI</h5>
+            <p class="card-text">Button, badge, alert, card, navbar, modal, dan list group siap pakai.</p>
+            <span class="badge bg-success">Komponen</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <div class="card-img-top"></div>
+          <div class="card-body">
+            <h5 class="card-title">Form &amp; Validasi</h5>
+            <p class="card-text">Form control, select, switch, floating label, dan validasi bawaan.</p>
+            <span class="badge bg-danger">Form</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PROGRESS BAR + BUTTON GROUP -->
+  <section id="keahlian" class="my-5">
+    <h2 class="judul-bagian mb-4">Kemajuan Belajar</h2>
+    <p class="mb-1">HTML &amp; CSS</p>
+    <div class="progress mb-3" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+      <div class="progress-bar bg-success" style="width: 90%">90%</div>
+    </div>
+    <p class="mb-1">JavaScript</p>
+    <div class="progress mb-3" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+      <div class="progress-bar bg-info" style="width: 70%">70%</div>
+    </div>
+    <p class="mb-1">Bootstrap 5</p>
+    <div class="progress mb-4" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+      <div class="progress-bar progress-bar-striped bg-warning text-dark" style="width: 80%">80%</div>
+    </div>
+
+    <div class="btn-group" role="group" aria-label="Contoh button group">
+      <button type="button" class="btn btn-primary">Kiri</button>
+      <button type="button" class="btn btn-outline-primary">Tengah</button>
+      <button type="button" class="btn btn-outline-danger">Kanan</button>
+    </div>
+  </section>
+
+  <!-- 6. TABEL -->
+  <section id="data" class="my-5">
+    <h2 class="judul-bagian mb-4">Data Mahasiswa</h2>
+    <div class="table-responsive">
+      <table class="table table-striped table-hover table-bordered align-middle">
+        <thead class="table-dark">
+          <tr><th>No</th><th>Nama</th><th>NPM</th><th>Program Studi</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Asep</td><td>2310631001</td><td>Informatika</td></tr>
+          <tr><td>2</td><td>Cecep</td><td>2310631002</td><td>Sistem Informasi</td></tr>
+          <tr><td>3</td><td>Deni Kurniawan</td><td>2310631004</td><td>Sistem Informasi</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 7. FORM + VALIDASI + MODAL -->
+  <section id="kontak" class="my-5">
+    <h2 class="judul-bagian mb-4">Form Kontak</h2>
+    <form id="formKontak" class="row g-3 needs-validation" novalidate>
+      <div class="col-md-6">
+        <div class="form-floating">
+          <input type="text" class="form-control" id="nama" placeholder="Nama" required>
+          <label for="nama">Nama lengkap</label>
+          <div class="invalid-feedback">Nama wajib diisi.</div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="form-floating">
+          <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+          <label for="email">Alamat email</label>
+          <div class="invalid-feedback">Masukkan email yang valid.</div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <select class="form-select" id="prodi" required>
+          <option value="" selected disabled>Pilih program studi</option>
+          <option>Informatika</option>
+          <option>Sistem Informasi</option>
+        </select>
+        <div class="invalid-feedback">Pilih salah satu program studi.</div>
+      </div>
+      <div class="col-md-6">
+        <div class="input-group">
+          <span class="input-group-text">@</span>
+          <input type="text" class="form-control" id="username" placeholder="Username" required>
+          <div class="invalid-feedback">Username wajib diisi.</div>
+        </div>
+      </div>
+      <div class="col-12">
+        <textarea class="form-control" id="pesan" rows="3" placeholder="Tulis pesan..." required></textarea>
+        <div class="invalid-feedback">Pesan tidak boleh kosong.</div>
+      </div>
+      <div class="col-12">
+        <div class="form-check form-switch">
+          <input class="form-check-input" type="checkbox" id="notif" checked>
+          <label class="form-check-label" for="notif">Kirim salinan ke email saya</label>
+        </div>
+      </div>
+      <div class="col-12">
+        <button class="btn btn-primary" type="submit">Kirim Pesan</button>
+        <button class="btn btn-outline-secondary" type="reset">Reset</button>
+      </div>
+    </form>
+  </section>
+</main>
+
+<!-- MODAL -->
+<div class="modal fade" id="modalSukses" tabindex="-1" aria-labelledby="judulModal" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="judulModal">Pesan terkirim</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+      </div>
+      <div class="modal-body">Terima kasih, pesan kamu sudah diterima.</div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Tutup</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="bg-dark text-white text-center py-3">
+  <small>&copy; 2026 Praktikum Pemrograman Berbasis Platform Web - Universitas Singaperbangsa Karawang</small>
+</footer>
+
+<!-- Bootstrap 5 JS (CDN) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const form = document.getElementById('formKontak');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      e.stopPropagation();
+      form.classList.add('was-validated');
+      return;
+    }
+    new bootstrap.Modal(document.getElementById('modalSukses')).show();
+    form.reset();
+    form.classList.remove('was-validated');
+  });
+</script>
+</body>
+</html>
